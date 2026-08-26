@@ -1,0 +1,4 @@
+interface:
+  display_name: "Seedance 视频复刻拆解"
+  short_description: "按固定规范爬取参考视频脚本并输出可直接生成的分镜提示词"
+  default_prompt: "Use $seedance-video-reconstruction to 爬脚本出脚本 from this reference video and produce timestamped Chinese Seedance prompts."
